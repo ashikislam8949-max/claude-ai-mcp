@@ -1,45 +1,53 @@
-# Claude.ai MCP Integration
+# Vertex AI Studio Frontend App with Node.js Backend
 
-This repository is the communication hub for **MCP (Model Context Protocol) integration in Claude.ai**. Use it to stay updated on technical changes and to report bugs or request features.
+This repository contains a frontend and a Node.js backend, designed to run together.
+The backend acts as a proxy, handling Google Cloud API calls.
 
-## How to Stay Updated
+This project is intended for demonstration and prototyping purposes only.
+It is not intended for use in a production environment.
 
-**For announcements only** (low noise):
-1. Go to [Discussions](../../discussions)
-2. Select the Announcements category, go to any message in the list, then click **Subscribe**
+## Prerequisites
 
-You'll be notified of:
-- Protocol changes (SSE deprecation, Streamable HTTP updates)
-- Session behavior changes
-- New MCP capabilities
-- Breaking changes and deprecations
-- Security updates
+To run this application locally, you need:
 
-## Report a Bug or Request a Feature
+*   **[Google Cloud SDK / gcloud CLI](https://cloud.google.com/sdk/docs/install)**: Follow the instructions to install the SDK.
 
-Use [Issues](../../issues/new/choose) to:
-- Report bugs with MCP servers or integrations
-- Request new features or improvements
+*   **gcloud Initialization**:
+    *   Initialize the gcloud CLI:
+        ```bash
+        gcloud init
+        ```
+    *   Authenticate for Application Default Credentials (needed to call Google Cloud APIs):
+        ```bash
+        gcloud auth application-default login
+        ```
 
-## What This Covers
+*   **Node.js and npm**: Ensure you have Node.js and its package manager, `npm`, installed on your machine.
 
-- **Integrations** - Connecting MCP servers to Claude.ai
-- **Session Management** - Initialization, reconnection, and lifecycle behavior
-- **Protocol Support** - SSE, Streamable HTTP, transport changes
-- **Tool & Resource Handling** - How Claude.ai discovers and invokes MCP tools
-- **OAuth & Authentication** - Token handling for MCP servers
+## Project Structure
 
-## What This Does NOT Cover
+The project is organized into two main directories:
 
-- The MCP specification itself → [modelcontextprotocol/specification](https://github.com/modelcontextprotocol/specification)
-- MCP SDKs → [modelcontextprotocol](https://github.com/modelcontextprotocol)
-- General Claude.ai issues (non-MCP) → [support.anthropic.com](https://support.anthropic.com)
+*   `frontend/`: Contains the Frontend application code.
+*   `backend/`: Contains the Node.js/Express server code to proxy Google Cloud API calls.
 
-## Resources
+## Backend Environment Variables
 
-- [MCP Specification](https://spec.modelcontextprotocol.io)
-- [MCP Directory](https://www.claudemcp.com)
+The `backend/.env.local` file is automatically generated when you download this application.
+It contains essential Google Cloud environment variables pre-configured based on your project settings at the time of download.
 
-## License
+The variables set in `backend/.env.local` are:
+*   `API_BACKEND_PORT`: The port the backend API server listens on (e.g., `5000`).
+*   `API_PAYLOAD_MAX_SIZE`: The maximum size of the request payload accepted by the backend server (e.g., `5mb`).
+*   `GOOGLE_CLOUD_LOCATION`: The Google Cloud region associated with your project.
+*   `GOOGLE_CLOUD_PROJECT`: Your Google Cloud Project ID.
 
-Use is subject to [Anthropic's Commercial Terms of Service](https://www.anthropic.com/legal/commercial-terms).
+**Note:** These variables are automatically populated during the download process.
+You can modify the values in `backend/.env.local` if you need to change them.
+
+## Installation and Running the App
+
+To install dependencies and run your Google Cloud Vertex AI Studio App locally, execute the following command:
+
+```bash
+npm install && npm run dev
