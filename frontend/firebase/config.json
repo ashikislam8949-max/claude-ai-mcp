@@ -1,0 +1,12 @@
+{
+  "webAppConfig": {
+    "projectId": "project-e1cd445c-8e76-4fcf-b75",
+    "appId": "1:663491465689:web:0180df0aadb087bab089c8",
+    "apiKey": "AIzaSyBQ6rf6nWwYz7nBegDpGMbjw_K0MO8ByCY",
+    "authDomain": "project-e1cd445c-8e76-4fcf-b75.firebaseapp.com",
+    "storageBucket": "project-e1cd445c-8e76-4fcf-b75.firebasestorage.app",
+    "messagingSenderId": "663491465689",
+    "measurementId": "G-GEFKK7GN59"
+  },
+  "databaseId": "app-builder-954f6739"
+}
