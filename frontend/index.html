@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOX Pro Lab &amp; IVUS Sovereign Governance OS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            sovereign: {
+              950: '#07090e',
+              900: '#0c1017',
+              850: '#111722',
+              800: '#182130',
+              700: '#233045',
+              accent: '#38bdf8',
+              emerald: '#10b981',
+              gold: '#fbbf24'
+            }
+          },
+          fontFamily: {
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  </head>
+<body class="bg-[#07090e] text-slate-100 antialiased selection:bg-sky-600 selection:text-white min-h-screen">
+  <div id="root"></div>
+  <script type="module" src="./index.tsx"></script>
+<script type="module" src="/index.js"></script></body>
+</html>
